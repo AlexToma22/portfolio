@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Alex Toma</title>
+    <link rel="icon" type="image/png" href="./assets/icons/article-line.png">
+    <link rel='stylesheet' href='./styles/main.css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+    <div class="lang-dropdown">
+        <!-- The main visible button -->
+        <button class="lang-dropdown__btn" onclick="toggleDropdown()">
+            <i class="fa-solid fa-globe"></i> <span data-i18n="LB"></span> <i class="fa-solid fa-chevron-down arrow"></i>
+        </button>
+  
+        <!-- The hidden menu that slides down -->
+        <div class="lang-dropdown__menu" id="langMenu">
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('ro')">Română</button>
+        </div>
+    </div>
+
+
+    
+    <div class="container-main">
+
+        <section class="container-main__subject">
+
+            <img class="container-main__subject__picture" src="./assets/images/profile.jpg"/>
+
+            <div class="container-main__subject__bio">
+                <h1 class="container-main__subject__bio__name">Alex Toma</h1>
+                <p class="container-main__subject__bio__text" data-i18n="Subject_Bio"></p>
+                <p class="container-main__subject__bio__email"><i class="fa-solid fa-envelope"></i> alex2toma22@gmail.com</p>
+            </div>
+
+        </section>
+
+        <sections class="container-main__socials">
+
+            <div class="container-main__socials__list">
+                <a href="https://github.com/AlexToma22" target="_blank"> <i class="fa-brands fa-square-linkedin"></i> linkedin</a>
+                <a href="https://github.com/AlexToma22" target="_blank"> <i class="fa-brands fa-github"></i> github</a>
+                <a href="./assets/docs/Resume Alex.pdf" target="_blank"> <i class="fa-solid fa-download"></i> <span class="behave-like-link" data-i18n="Socials_Resume"></span></a>
+            </div>
+
+        </sections>
+
+
+        <section class="container-main__skills-n-qualifications">
+
+            <h2 data-i18n="SQ_Title"></h2>
+            <ul class="container-main__skills-n-qualifications__list">
+                <li><i class="fa-solid fa-check"></i> <span data-i18n="SQ1"></span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-i18n="SQ2"></span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-i18n="SQ3"></span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-i18n="SQ4"></span></li>
+            </ul>
+        </section>
+
+        <section class="container-main__techstack">
+
+            <h2 data-i18n="TS_Title"></h2>
+            <div class="container-main__techstack__list">
+                <div class="container-main__techstack__list__element"><span><i class="fa-solid fa-code"></i> <span>Python, C#, JavaScript, Visual Basic (VB)</span> </span></div>
+                <div class="container-main__techstack__list__element"><span><i class="fa-solid fa-database"></i> MSSQL, relational databases, SSRS reports</span></div>
+                <div class="container-main__techstack__list__element"><span><i class="fa-solid fa-down-left-and-up-right-to-center"></i> Cross-Platform API integrations (REST)</span></div>
+                <div class="container-main__techstack__list__element"><span><i class="fa-solid fa-wrench"></i> VMware, Git, .NET, MS suite, Asana</span></div>
+            </div>
+
+        </section>
+
+        <section class="container-main__work-history">
+            <h2 data-i18n="WH_Title"></h2>
+            <div class="container-main__work-history__line-break"></div>
+
+            <div class="container-main__work-history__amazon" id="amazon-block1">
+                <h3 class="container-main__work-history__amazon__title"><i class="fa-solid fa-briefcase"></i> <span class="behave-like-primary-text" data-i18n="WH_Firm1"></span></h3>
+                
+                <ul class="container-main__work-history__amazon__description">
+                    <li class="container-main__work-history__amazon__description__date-n-position"><i class="fa-solid fa-calendar"></i> 06/2025 - 10/2025 | <i class="fa-solid fa-user-tie"></i> Associate Partner - HR</li>
+                    <p data-i18n="WH_Description1"></p>
+                    <p class="container-main__work-history__amazon__description__secondary-title" data-i18n="WH_Description2"></p>
+                    <ul class="fa-ul">
+                        <li class="container-main__work-history__amazon__description__achievement"><span class="fa-li"><i class="fa-solid fa-award"></i></span><strong data-i18n="WH_Ach_Strong1" class="container-main__work-history__amazon__description__achievement__strongtext"></strong> <span data-i18n="WH_Ach_Text1"></span></li>
+                        <li class="container-main__work-history__amazon__description__achievement"><span class="fa-li"><i class="fa-solid fa-award"></i></span><strong data-i18n="WH_Ach_Strong2" class="container-main__work-history__amazon__description__achievement__strongtext"></strong> <span data-i18n="WH_Ach_Text2"></span> <a href="https://asana.com/" target="_blank">Asana</a></li>
+                        <li class="container-main__work-history__amazon__description__achievement"><span class="fa-li"><i class="fa-solid fa-award"></i></span><strong data-i18n="WH_Ach_Strong3" class="container-main__work-history__amazon__description__achievement__strongtext"></strong> <span data-i18n="WH_Ach_Text3_1"></span> <a href="https://asana.com/" target="_blank">Asana</a> <span data-i18n="WH_Ach_Text3_2"></span></li>
+                    </ul>
+                </ul>
+            </div>
+
+            <div class="container-main__work-history__amazon" id="amazon-block2">
+
+                <ul class="container-main__work-history__amazon__description">
+                    <li class="container-main__work-history__amazon__description__date-n-position"><i class="fa-solid fa-calendar"></i> 12/2024 - 06/2025 | <i class="fa-solid fa-user-tie"></i> Interim Associate Partner - HR <br><a href="./assets/docs/Amazon_review.pdf" target="_blank" id="employment-reference"> <span data-i18n="WH_ER" class="behave-like-link"></span> <i class="fa-solid fa-file-circle-check"></i></a></li>
+                    <p data-i18n="WH_Description3"></p>
+                    <p data-i18n="WH_Description4"></p>
+                    <ul class="fa-ul">
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong1" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text1"></span></li>
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong2" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text2"></span></li>
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong3" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text3"></span></li>
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong4" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text4"></span></li>
+                    </ul>
+                </ul>
+            </div>
+
+            <div class="container-main__work-history__amazon" id="amazon-block2">
+
+                <ul class="container-main__work-history__amazon__description">
+                    <li class="container-main__work-history__amazon__description__date-n-position"><i class="fa-solid fa-calendar"></i> 01/2024 - 12/2024 | <i class="fa-solid fa-user-tie"></i> Workforce Staffing (WFS)</li>
+                    <p data-i18n="WH_Description5"></p>
+                    <p data-i18n="WH_Description6"></p>
+                    <ul class="fa-ul">
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong5" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text5_1"></span> <a href="https://www.salesforce.com/eu/" target="_blank">Salesforce</a> <span data-i18n="WH_LE_Text5_2"></span></li>
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong6" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text6"></span></li>
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong7" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text7"></span></li>
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong8" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text8"></span></li>
+                        <li class="container-main__work-history__amazon__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong9" class="container-main__work-history__amazon__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text9"></span></li>
+                    </ul>
+                </ul>
+            </div>
+            <div class="container-main__work-history__line-break"></div>
+
+
+            <div class="container-main__work-history__futuredat">
+                <h3 class="container-main__work-history__futuredat__title"><i class="fa-solid fa-briefcase"></i> <span class="behave-like-primary-text" data-i18n="WH_Firm2"></span></h3>
+                <ul class="container-main__work-history__futuredat__description">
+                    <li class="container-main__work-history__futuredat__description__date-n-position"><i class="fa-solid fa-calendar"></i> 09/2020 - 07/2023 | <i class="fa-solid fa-user-tie"></i> Junior software developer & consultant <br><a href="./assets/docs/Futuredat_review.pdf" target="_blank" id="employment-reference"><span data-i18n="WH_ER" class="behave-like-link"></span> <i class="fa-solid fa-file-circle-check"></i></a></li>
+                    <p><span data-i18n="WH_Description7_1"></span> <a href="https://www.matrix42.com" target="_blank">Matrix42</a><span data-i18n="WH_Description7_2"></span></p>
+                    <p data-i18n="WH_Description8"></p>
+                    <ul class="fa-ul">
+                        <li class="container-main__work-history__futuredat__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong10" class="container-main__work-history__futuredat__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text10"></span></li>
+                        <li class="container-main__work-history__futuredat__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong11" class="container-main__work-history__futuredat__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text11"></span> <a href="https://www.vmware.com" target="_blank">VMware</a>.</li>
+                        <li class="container-main__work-history__futuredat__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong12" class="container-main__work-history__futuredat__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text12"></span></li>
+                        <li class="container-main__work-history__futuredat__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong13" class="container-main__work-history__futuredat__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text13"></span></li>
+                        <li class="container-main__work-history__futuredat__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong14" class="container-main__work-history__futuredat__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text14"></span></li>
+                        <li class="container-main__work-history__futuredat__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong15" class="container-main__work-history__futuredat__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text15"></span></li>
+                        <li class="container-main__work-history__futuredat__description__list-e"><span class="fa-li"><i class="fa-solid fa-check"></i></span><strong data-i18n="WH_LE_Strong16" class="container-main__work-history__futuredat__description__list-e__strongtext"></strong> <span data-i18n="WH_LE_Text16"></span></li>
+                    </ul>
+                </ul>
+
+            </div>
+
+        </section>
+
+    </div>
+    
+    <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>

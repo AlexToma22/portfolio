@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap');
+
+:root{
+    --mainTextColor-light:#000;
+    --secondaryTextColor-light:rgb(51 51 51);
+    --mainLinkColor-light:#0da2b8;
+    --mainBorderColor-light:rgb(218, 218, 218);
+    --mainBgColor-light:rgb(249, 250,251);
+
+    --mainTextColor-dark:#fff;
+    --secondaryTextColor-dark:#adb0b1;
+    --mainLinkColor-dark:rgb(30, 190,214);
+    --mainBorderColor-dark:#2b3031;
+    --mainBgColor-dark:#131415;
+    --mainContainerColor-dark:#1a1c1e;
+
+    --mainTextColor:var(--mainTextColor-dark);
+    --secondaryTextColor:var(--secondaryTextColor-dark);
+    --mainLinkColor:var(--mainLinkColor-dark);
+    --mainBorderColor:var(--mainBorderColor-dark);
+    --mainBgColor:var(--mainBgColor-dark);
+    --mainContainerColor:var(--mainContainerColor-dark);
+}
+
+// General design ############################
+
+* {
+    font-family: 'Readex Pro';
+    line-height: 1.5em;
+    box-sizing: border-box;
+    color: var(--mainTextColor)
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: var(--mainBgColor);
+}
+
+p, span, li{
+    color: var(--secondaryTextColor);
+    font-size: 1em;
+}
+
+a{
+    text-decoration: none;
+    color: var(--mainLinkColor);
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+li{
+    line-height: 1.9em;
+}
+
+
+// Content design #################################
+
+.lang-dropdown {
+    position: fixed;
+    top: 0.5em;
+    left: 0.5em;
+    z-index: 2500;
+    display: inline-block;
+
+
+    // The trigger button
+    &__btn {
+        background: var(--mainContainerColor);
+        border: 1px solid var(--mainBorderColor);
+        color: var(--secondaryTextColor);
+        padding: 0.5em 1em;
+        font-size: 0.9em;
+        font-weight: 500;
+        border-radius: 4px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 0.5em;
+        transition: all 0.2s ease;
+
+        &:hover {
+            color: var(--mainTextColor);
+            border-color: var(--mainLinkColor);
+        }
+
+        .arrow {
+            font-size: 0.8em;
+            transition: transform 0.2s ease;
+        }
+    }
+
+    // The hidden dropdown items
+    &__menu {
+        display: none; /* Hidden by default */
+        position: absolute;
+        top: calc(100% + 5px); /* Sits exactly 5px below the button */
+        left: 0;
+        background-color: var(--mainContainerColor);
+        border: 1px solid var(--mainBorderColor);
+        border-radius: 4px;
+        min-width: 120px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+        z-index: 2000; /* Ensures it floats on top of everything*/
+        overflow: hidden;
+
+        &.show {
+            display: block; /* Triggered by JavaScript */
+        }
+
+        button {
+            width: 100%;
+            background: transparent;
+            border: none;
+            color: var(--secondaryTextColor);
+            padding: 0.75em 1em;
+            text-align: left;
+            font-size: 0.9em;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+
+            &:hover {
+                background-color: var(--mainBorderColor);
+                color: var(--mainLinkColor);
+            }
+        }
+    }
+}
+
+
+.container-main{
+    max-width: 43.75em;
+    margin: 0 auto;
+
+    &__subject{
+        display: flex;
+        align-items: center;
+        gap: 4em;
+
+        &__bio{
+            font-weight: 300;
+
+            &__name{
+                font-size: 3em;
+                line-height: 1em;
+            }
+
+            &__email{
+                color: var(--mainTextColor);
+                font-weight: 450;
+            }
+        }
+
+        &__picture{
+            border-radius: 50%;
+            height: 11em;
+            width: 11em;
+            object-fit: cover;
+        }
+
+    }
+
+    &__socials{
+
+        &__list{
+            display: flex;
+            justify-content: flex-start;
+            column-gap: 3em;
+            flex-wrap: wrap;
+            margin-top: 2em;
+        }
+
+        
+    }
+
+    &__skills-n-qualifications{
+
+        margin-top: 3em;
+
+        &__list{
+            list-style: none;
+        }
+    }
+
+    &__techstack{
+
+        &__list{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1em;
+            font-size: 0.9em;
+
+            &__element{
+                border:1px solid var(--mainBorderColor);
+                padding: 0.5em 1em;
+                border-radius: 5px;
+            }
+        }
+    }
+
+    &__work-history{
+
+        margin-top: 3em;
+
+        &__line-break{
+            margin-top: 3em;
+            border-bottom: 1px solid var(--mainBorderColor);
+        }
+
+        &__amazon{
+            margin-top: 2em;
+            border-left: 1px solid var(--mainBorderColor);
+
+            &__title{
+                margin-left: 2em;
+                font-weight: 500;
+            }
+
+            &__description{
+                list-style: none;
+
+                &__date-n-position{
+                    font-weight: 450;
+                    font-size: 1.1em;
+                }
+
+                &__secondary-title{
+                    font-weight: 400;
+                    font-size: 1.1em;
+                }
+
+                &__achievement{
+                    margin-bottom: 1em;
+                    line-height: 1.4;
+
+                    &__strongtext{
+                        font-weight: 400;
+                    }
+                }
+
+                &__list-e{
+                    margin-bottom: 1em;
+                    line-height: 1.4;
+
+                    &__strongtext{
+                        font-weight: 400;
+                    }
+                }
+            }
+        }
+
+
+        &__futuredat{
+            margin-top: 2em;
+            border-left: 1px solid var(--mainBorderColor);
+
+            &__title{
+                margin-left: 2em;
+                font-weight: 500;
+
+            }
+
+            &__description{
+                list-style: none;
+
+                &__date-n-position{
+                    font-weight: 450;
+                    font-size: 1.1em;
+                }
+
+                &__secondary-title{
+                    font-weight: 400;
+                    font-size: 1.1em;
+                }
+
+                &__achievement{
+                    margin-bottom: 1em;
+                    line-height: 1.4;
+
+                    &__strongtext{
+                        font-weight: 400;
+                    }
+                }
+
+                &__list-e{
+                    margin-bottom: 1em;
+                    line-height: 1.4;
+
+                    &__strongtext{
+                        font-weight: 400;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Specific design ####################################
+
+// Font awesome---------
+
+.fa-square-linkedin{
+    color: #0A66C2
+}
+
+.fa-download{
+    color: var(--mainLinkColor)
+}
+
+.fa-check{
+    color: green;
+    font-weight: 500;
+    
+}
+
+.fa-award{
+    color: #fab802;
+}
+
+.fa-user-tie, .fa-calendar{
+    color: var(--secondaryTextColor)
+}
+
+.fa-file-circle-check{
+    color: var(--mainLinkColor);
+}
+
+
+// specific elements (IDs) ----------------
+
+#amazon-block2{
+    margin-top: 4em;
+}
+
+#employment-reference{
+    font-size: 0.9em;
+    font-weight: 400;
+}
+
+.behave-like-link{
+    color: var(--mainLinkColor);
+}
+
+.behave-like-primary-text{
+    color: var(--mainTextColor)
+}
+
+// Responsiveness ##############################
+
+@media(max-width:760px){
+
+    .container-main{
+        padding-left: 1em;
+        padding-right: 1em;
+
+        &__subject{
+            flex-direction: column;
+            padding-top: 2em;
+
+        }
+
+        &__work-history{
+            
+            &__amazon, &__futuredat{
+                border-left: none;
+                padding-left: 0;
+            }
+        }
+    }
+}
