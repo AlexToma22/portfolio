@@ -166,6 +166,6 @@ export const translations = {
         WH_LE_Strong15:"Am dezvoltat și generat rapoarte de date detaliate",
         WH_LE_Text15:"pentru clienți utilizând SQL Server Reporting Services (SSRS).",
         WH_LE_Strong16:"Am colaborat direct cu clienții",
-        WH_LE_Text16:"tpentru a le evalua nevoile operaționale și a implementa soluții tehnice personalizate direct pe platforma Matrix42.",
+        WH_LE_Text16:"pentru a le evalua nevoile operaționale și a implementa soluții tehnice personalizate direct pe platforma Matrix42.",
     }
 }
